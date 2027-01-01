@@ -9,9 +9,8 @@
 
 <div align="center">
   <p>
-    I’m a Computer Science and Business Systems student at SJEC Mangaluru and a Full-Stack & AI Systems builder. I enjoy creating practical web, mobile, AI, and embedded solutions, turning ideas into useful products, and continuously learning through hackathons, ideathons, and real-world projects.
+    I enjoy building apps and embedded systems that solve everyday problems. Hackathons and ideathons are where I try out new ideas and turn them into working prototypes.
   </p>
-  <p><b>5× Hackathon Winner</b> · <b>8× Ideathon Winner</b> · Open to collaboration</p>
 </div>
 
 <hr />
